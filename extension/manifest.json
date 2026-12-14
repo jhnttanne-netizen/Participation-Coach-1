@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Participation Coach (Demo Day beta)",
+  "version": "0.1.0",
+  "description": "Class participation feedback prototype for Taejae. Mock data only. Click the icon to open the coach in a side panel.",
+  "permissions": ["sidePanel"],
+  "action": { "default_title": "Open Participation Coach" },
+  "side_panel": { "default_path": "panel.html" },
+  "background": { "service_worker": "background.js" },
+  "sandbox": { "pages": ["app.html"] },
+  "content_security_policy": {
+    "sandbox": "sandbox allow-scripts allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval'; object-src 'self'"
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
